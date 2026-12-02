@@ -17,15 +17,56 @@ Software engineer with 6+ years of experience working in AWS environments and da
 - **Application development:** Streamlit, Docker, AWS Lambda, JSON data workflows
 - **Data and AI:** ETL pipelines, vector search, local language models, TensorFlow, Keras, OpenCV
 
-### Deployed Projects:
-
-- [TicTacTaire](https://tictactaire.onrender.com/): Delivered a custom solitaire web application for a local game designer, deployed on Render.
-- [AWS Certification Coach](https://aws-certification-coach-latest.onrender.com/): Built and deployed an application that evaluates freeform answers to AWS certification practice questions.
-
 ### Certifications:
 
 - Certified AWS Cloud Practitioner (AWS, 2025)
 - Post-Graduate Certificate in Artificial Intelligence & Machine Learning (UT, 2026)
+
+## Deployed Projects:
+
+### Quick Links
+
+- [AWS Certification Coach](https://aws-certification-coach-latest.onrender.com/): Built and deployed an application that evaluates freeform answers to AWS certification practice questions.
+- [D&D Character Creator](https://github.com/DanielLevenstein/dnd-character-skill): Built a conversational AI skill that turns players’ D&D 5e character choices into fillable PDF sheets and editable Word notes.
+- [TicTacTaire](https://tictactaire.onrender.com/): Delivered a custom solitaire web application for a local game designer, deployed on Render.
+
+### D&D Character Creator Skill
+
+🔗 Install Instructions: [DanielLevenstein/dnd-character-skill](https://github.com/DanielLevenstein/dnd-character-skill)
+🔗 Character Sheet Download: [Character Sheet Download](https://github.com/DanielLevenstein/dnd-character-skill/blob/main/input/templates/DnD-2024-Extended-Character-Editable.pdf)
+
+**Overview:**
+Built a standalone AI skill that guides players through creating and revising D&D 5e characters.
+It uses the player’s choices to build a character grounded in the 2014 or 2024 rules, then exports editable PDFs and Word documents for use at the table.
+
+**Key Features:**
+
+- Guides players through character creation in conversation and keeps suggestions separate from confirmed choices.
+- Exports fillable PDF sheets and editable Word character notes. Extended PDF templates include space for class and species features, spells, and an optional full backstory.
+- Ships with blank, fillable templates players can use on their own, plus completed examples that show how to organize spells by level across multiple pages.
+
+![Template Preview](charts/detailed_spells.png)
+
+### 🎓 AWS Certification Coach
+
+🔗 GitHub: [DanielLevenstein/AWS-Certification-Coach](https://github.com/DanielLevenstein/AWS-Certification-Coach)<br>
+🔗 Live Demo: [aws-certification-coach-onrender](https://aws-certification-coach-latest.onrender.com/)
+
+**Languages:** Python
+
+**Overview:** Developed an AI-powered study application for AWS certification practice. The app presents freeform AWS exam-style questions, evaluates learner answers with a trained local classifier, and returns structured coaching feedback with score, missing concepts, detailed answer guidance, and original multiple-choice provenance.
+
+**Key Features:**
+
+- Built a Streamlit study interface for answering AWS certification questions in freeform text.
+- Generated self-authored AWS exam-style training, holdout, and sample question datasets.
+- Designed a combined JSON artifact format that stores questions, original multiple-choice provenance, correct answers, wrong answers, and partial-credit examples together.
+- Trained a local answer classifier to evaluate full-answer correctness with release metrics for accuracy, precision, recall, and confusion matrix results.
+- Created a partial-credit regression model using continuous answer ratings and mean-squared error evaluation.
+- Added validation tests for classifier behavior, low-credit answer rejection, memory overhead, generated artifacts, and model performance.
+- Containerized the application with Docker for local deployment and Render-ready hosting.
+
+**Tools & Technologies:** Streamlit, Docker, Machine Learning, ML Evaluation, Classification Models, Regression Models, JSON Data Pipelines, Automated Testing, AWS Certification Content
 
 ## Featured Projects:
 
@@ -53,29 +94,6 @@ Built an application for managing tabletop campaign characters and session notes
 ![Character_View](charts/Party_View.png)
 
 *Figure: Displays generated knowledge graph of main character in test campaign.*
-
----
-
-### 🎓 AWS Certification Coach
-
-🔗 GitHub: [DanielLevenstein/AWS-Certification-Coach](https://github.com/DanielLevenstein/AWS-Certification-Coach)<br>
-🔗 Live Demo: [aws-certification-coach-onrender](https://aws-certification-coach-latest.onrender.com/)
-
-**Languages:** Python
-
-**Overview:** Developed an AI-powered study application for AWS certification practice. The app presents freeform AWS exam-style questions, evaluates learner answers with a trained local classifier, and returns structured coaching feedback with score, missing concepts, detailed answer guidance, and original multiple-choice provenance.
-
-**Key Features:**
-
-- Built a Streamlit study interface for answering AWS certification questions in freeform text.
-- Generated self-authored AWS exam-style training, holdout, and sample question datasets.
-- Designed a combined JSON artifact format that stores questions, original multiple-choice provenance, correct answers, wrong answers, and partial-credit examples together.
-- Trained a local answer classifier to evaluate full-answer correctness with release metrics for accuracy, precision, recall, and confusion matrix results.
-- Created a partial-credit regression model using continuous answer ratings and mean-squared error evaluation.
-- Added validation tests for classifier behavior, low-credit answer rejection, memory overhead, generated artifacts, and model performance.
-- Containerized the application with Docker for local deployment and Render-ready hosting.
-
-**Tools & Technologies:** Streamlit, Docker, Machine Learning, ML Evaluation, Classification Models, Regression Models, JSON Data Pipelines, Automated Testing, AWS Certification Content
 
 ---
 
