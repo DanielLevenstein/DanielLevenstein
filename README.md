@@ -32,7 +32,7 @@ Software engineer with 6+ years of experience working in AWS environments and da
 
 ### D&D Character Creator Skill
 
-🔗 Install Instructions: [DanielLevenstein/dnd-character-skill](https://github.com/DanielLevenstein/dnd-character-skill)
+🔗 Install Instructions: [DanielLevenstein/dnd-character-skill](https://github.com/DanielLevenstein/dnd-character-skill)<br>
 🔗 Character Sheet Download: [Character Sheet Download](https://github.com/DanielLevenstein/dnd-character-skill/blob/main/input/templates/DnD-2024-Extended-Character-Editable.pdf)
 
 **Overview:**
@@ -68,7 +68,7 @@ It uses the player’s choices to build a character grounded in the 2014 or 2024
 
 **Tools & Technologies:** Streamlit, Docker, Machine Learning, ML Evaluation, Classification Models, Regression Models, JSON Data Pipelines, Automated Testing, AWS Certification Content
 
-## Featured Projects:
+## Other Projects:
 
 ![Character_Rewrite](charts/Character_Rewrite.png)
 
