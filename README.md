@@ -33,7 +33,7 @@ Software engineer with 6+ years of experience working in AWS environments and da
 ### D&D Character Creator Skill
 
 🔗 Install Instructions: [DanielLevenstein/dnd-character-skill](https://github.com/DanielLevenstein/dnd-character-skill)<br>
-🔗 Character Sheet Download: [Character Sheet Download](https://github.com/DanielLevenstein/dnd-character-skill/blob/main/input/templates/DnD-2024-Extended-Character-Editable.pdf)
+🔗 Character Sheet Downloads: [Character Sheet Downloads](https://github.com/DanielLevenstein/dnd-character-skill/tree/main/dist/templates)
 
 **Overview:**
 Built a standalone AI skill that guides players through creating and revising D&D 5e characters.
@@ -45,7 +45,7 @@ It uses the player’s choices to build a character grounded in the 2014 or 2024
 - Exports fillable PDF sheets and editable Word character notes. Extended PDF templates include space for class and species features, spells, and an optional full backstory.
 - Ships with blank, fillable templates players can use on their own, plus completed examples that show how to organize spells by level across multiple pages.
 
-![Template Preview](charts/detailed_spells.png)
+![Template Preview](charts/dynamic_model_output2.png)
 
 ### 🎓 AWS Certification Coach
 
